@@ -5,6 +5,8 @@ params = get_db_params()
 
 def execute(config):
     import psycopg2
+import utils.transport
+import utils.session
     err = None
     cur = None
     connection = None

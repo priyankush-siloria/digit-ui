@@ -6,6 +6,8 @@ import requests
 import json
 from dateutil import parser
 
+import utils.transport
+import utils.session
 def map_MC(s):
     if s in MC:
         return 'MC'
